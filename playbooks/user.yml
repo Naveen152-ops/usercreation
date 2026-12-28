@@ -23,6 +23,7 @@
         home: "/home/{{ item.name }}"
         password: "{{ 'gogo' | password_hash('sha512') }}"
         group: "{{ item.job }}"
+        groups: "{{ 'dev' if item.job == 'developer' else 'developer' }}"
       loop: "{{ Trainees }}"
 
     - name: Display user creation status
