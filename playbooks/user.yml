@@ -1,6 +1,6 @@
 ---
 - name: Demonstrate the user creation
-  hosts: all
+  hosts: [ sri, santosh]
   become: true
   gather_facts: false
 
