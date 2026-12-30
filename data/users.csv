@@ -1,4 +1,4 @@
 username,full_name,state,groups,sudo_profile,login_shell,public_key_file
-joe,John White,present,angeles,none,/bin/bash,keys/john.pub
-ron,Ronny Romeo,present,angeles,none,/bin/bash,keys/ronny.pub
-jack,Jacks Deniel,present,secops,none,/bin/bash,keys/jacks.pub
+joe,John White,present,angeles,none,/bin/bash,keys/joe.pub
+ron,Ronny Romeo,present,angeles,none,/bin/bash,keys/ron.pub
+jack,Jacks Deniel,present,secops,none,/bin/bash,keys/jack.pub
